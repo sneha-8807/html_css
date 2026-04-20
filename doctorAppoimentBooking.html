@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Appoinment Booking From</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient( to right, rgb(238, 135, 152), rgb(140, 220, 240));
+            padding: 40px;
+            margin: 0;
+        }
+        form{
+            background-color: azure;
+            max-width: 700px;
+            margin: auto;
+            padding: 30px 35px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+        h1,h2,h3{
+            text-align: center;
+        }
+        h1{color: crimson;}
+        h2{color: blueviolet; font-size: 1.05rem;}
+        h3{color: black; margin-top: 0;}
+        input,textarea ,select{
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            font-size: 0.95rem;
+            box-sizing: border-box;
+            border-radius: 4px;
+        }
+        textarea{resize: vertical;}
+        .name-row{
+            display: flex;
+            gap: 10px;
+        }
+        .name-row input{
+            flex: 1;
+        }
+        input[type="reset"],button[type="submit"]{
+            width: 90px;
+            padding: 10px,24px;
+            border:none;
+            border-radius: 6px;
+            cursor:pointer;
+            font-weight: 500;
+            letter-spacing: 0.4px;
+        }
+        input[type="reset"]{
+            background: crimson;
+            color: white;
+            margin-right: 12px;
+        }
+        input[type="reset"]:hover{background: rgb(238, 41, 81);}
+        button[type="submit"]{
+            background: darkgreen;
+            color: white; 
+            margin-right: 12px;
+            height: 35px;
+        }
+        button[type="submit"]:hover{background: rgb(8, 207, 8);}
+        fieldset{
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        legend{
+            padding: 0 8px;
+            font-weight: bold;
+            color: rgb(10, 4, 90);
+        }
+        .note { font-size: 0.9rem; color: #555; }
+        </style>
+</head>
+<body>
+    <form action="Url" method="GET" autocomplete="off">
+        <h3>Welcome to our Website…</h3>
+        <h1><u>Online Doctors Appoinment</u></h1>
+        <h2> Thank you for chossing our website for your health care</h2>
+        <hr>
+        <fieldset>
+            <legend><b>Parsonal details</b></legend>
+            <label><b>Name:</b></label>
+            <div class="name-row">
+                <input type="text"  name="myname" placeholder="First name" required>
+                <input type="text"  name="myname" placeholder="Second name" required>
+                <input type="text"  name="myname" placeholder="Third name" required>
+            </div>
+            <label><b>Date of birth:</b></label>
+            <input type="date" name="dob" required>
+            <label><b>Enter your Adhar number:</b></label>
+            <input type="number" name="adhar" placeholder="Enter your adhar" pattern="[0-9]{12}" title="12‑digit Aadhaar number" required>
+            <label><b>Enter your full adddress:</b></label>
+            <textarea name="adrress" rows="4" placeholder="Enter your address" required></textarea>
+            <label><b>Enter your Mobile number:</b></label>
+            <input type="tel" name="phone" placeholder="Enter phone number" pattern="[0-9]{10}" title="10 digit mobile number"required>
+            <label><b>Enter your Email:</b></label>
+            <input type="Email" name="gmail" placeholder="Enter your email" required>
+        </fieldset>
+        <fieldset>
+            <legend><b>Disease details</b></legend>
+            <label><b>Enter the disease name(if you know):</b></label>
+            <input type="text" name="disease" placeholder="Enter your disease"required>
+            <label><b>Enter Your symbol of Disease:</b></label>
+            <textarea name="sysmbol" rows="4" placeholder="Enter your symbols disease" required></textarea>
+        </fieldset>
+        <fieldset>
+            <legend><b>Doctor's details</b></legend>
+            <label><b>Enter the doctor's name:</b></label>
+            <input type="text" name="dname" placeholder="Enter doctor's name" required>
+            <p><b>Available dates for Appoinment:</b></p>
+            <label><b>Select the Appoinment date:</b></label>
+            <input list="availableDate" name="appoinmentDate" required>
+            <datalist id="availableDate">
+                <option value="20th july, 2025">
+                <option value="25th july, 2025">
+                <option value="30th july, 2025">
+                <option value="10th August, 2025">
+                <option value="15th August, 2025">
+                <option value="20th August, 2025">
+            </datalist>
+        </fieldset>
+        <p class="note">If you change any data , click <b>Reset</b> and fill the form again.</p>
+        <input type="reset" value="Reset">
+        <p class="note">If your form fill up is done then press <b>Submit</b></p>
+        <button type="submit">Submit</button>
+        <p class="note" style="margin-top: 18px;">Please allow up to 24 hours for processing.  
+         If your  appoinment requested date is  available for the Doctor, we will contact you by email.</p>
+    </form>
+</body>
+</html>

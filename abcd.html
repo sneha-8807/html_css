@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox Navigation Bar - Div Style</title>
+    <style>
+        .container {
+            display: flex;
+            justify-content: space-between;
+            background-color: #222;
+            padding: 10px;
+        }
+
+        .div1, .div2 {
+            display: flex;
+        }
+
+        .div1 a, .div2 a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        .div1 a:hover, .div2 a:hover {
+            background-color: #444;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="div1">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="div2">
+            <a href="#">Login</a>
+        </div>
+    </div>
+
+</body>
+</html>

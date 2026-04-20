@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      background-color: teal;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+    }
+
+    .navbar .title {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .navbar .menu {
+      display: flex;
+      gap: 30px;
+    }
+
+    .navbar .menu div {
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    .background-section {
+      background-image: url("boyimage.png");
+      background-size: cover;
+      background-position: center;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .card-section {
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+      gap: 30px;
+    }
+
+    .card {
+      background-color: lightgray;
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .card1 img {
+      width: 150px;
+      height: 150px;
+      border: 2px solid white;
+      
+      border-radius: 100px;
+     
+      display: flex;
+      
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <div class="title">C</div>
+    <div class="menu">
+      <div>Home</div>
+      <div>About</div>
+    </div>
+  </div>
+
+  <div class="background-section">
+    Some Background Image
+  </div>
+
+  <div class="card-section">
+    <div class="card1"><img src="boyimage.png" alt="image"></div>
+    <div class="card">Box 2</div>
+    <div class="card">Box 3</div>
+  </div>
+
+</body>
+
+</html>

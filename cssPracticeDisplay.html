@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>use of display in css</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .navber{
+            height: 70px;
+            background-color: black;
+            color: white;
+        }
+        .navber ul li a{
+                color: white;
+                text-decoration: none;
+            }
+        .navber ul li{
+                display: inline-block;
+                margin: 25px 14px;
+                font-size: 20px;
+        }
+        .right{
+            display: inline-block;
+            width: 50%;
+            height: 90vh;
+            font-family: 'Times New Roman', Times, serif;
+            background-image: url(boyimage2.png);
+            background-size: cover;
+            background-position: center;
+        }
+        .left{
+            background-color: red;
+             display: inline-block;
+            width: 50%;
+            height: 90vh;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        footer{
+            background-color: blue;
+            color: antiquewhite;
+            padding: 34px;
+            font-style: italic;
+        }
+        .center{
+            text-align: center;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="navber">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div><div class="right">
+Lorem, ipsum dolor sit amet consectetur adipisicing elit. Excepturi, numquam.
+    </div><div class="left">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Placeat, quos?
+    </div>
+    <footer>
+        <p class="center">copyright &copy; practice set 4 - all right reserved</p>
+    </footer>
+</body>
+</html>

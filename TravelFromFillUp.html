@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel from fill up for trip</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+     body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #d4fc79, #96e6a1);
+      padding: 40px;
+      margin: 0;
+    }
+    form {
+      background: #fff;
+      max-width: 700px;
+      margin: auto;
+      padding: 30px 35px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+        h3.ex1{
+            color: black;
+            
+        }
+        h1{
+            text-align: center;
+            color: rgb(52, 4, 97);
+        }
+        label{
+            color: black;
+        }
+        textarea { resize: vertical; }
+        legend , h5{
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <form action="Url" method="GET" accept-charset="UTF-8" autocomplete="off" enctype="">
+    <h3 class="ex1">welcome to Our Website.......</h3>
+    <h1><u>Best Tour Travel</u></h1>
+    <h2 style="color: blanchedalmond;margin: 25px;">Hello , Thank you for chouse our travel website for your trip.</h2>
+    <hr>
+    <h3 >Please complete all infomation below to book your trip tikit:</h3>
+    <fieldset>
+        <legend><b>Enter your parsonal details:</b></legend>
+    <label for="fname"><b>Name:</b></label>
+    <input type="text" placeholder="First name" name="" id="fname">
+    <input type="text" placeholder="Second name" name="" id="fname">
+    <input type="text" placeholder="Last name" name="" id="fname">
+    <br><br>
+    <label for="dname"><b>DOB:</b></label>
+    <input type="text" placeholder="Date of Birth" name="" id="dname">
+    <label for="aname"><b>Enter Your Adhar NO. :</b></label>
+    <input type="text"placeholder="Enter your Adhar" name="" id="aname"><br><br>
+    <label for="addname"><b>Give your full address:</b></label>
+    <textarea name="address" rows="4" placeholder="Enter your address" required></textarea><br><br>
+    <label for="pno"><b>Enter your mobile number:</b></label>
+    <input type="text"placeholder="Enter your PH No." name=""id="pno"><br><br>
+    <label for="gname"><b>Email :</b></label>
+    <input type="text" placeholder="Email ID" name="" id="gname"><br><br>
+    </fieldset>
+    <br><br>
+    <fieldset>
+    <legend>Enter your Trip details</legend><br>
+    <label for="pname"><b>Enter your trip palce name:</b></label>
+    <input type="text"placeholder=" Enter your Trip Place name:"name=""id="pname">
+    <p><b>Our available date for this trip is given below.</b></p>
+    <p><b>Choose Your  Trip Date:</b></p>
+    <input list="availableDate" name="availableDate">
+    <datalist id="availableDate">
+        <option value="20th July,2025">By Bus(AC)</option>
+        <option value="28 July,2025">By Train(AC)</option>
+        <option value="15th August,2025">By Plane</option>
+        <option value="20th September,2025">By Train(AC)</option>
+        <option value="20th October,2025">By Train(AC)</option>
+        <option value="20th December,2025">By Bus(AC)</option>
+    </datalist>
+    </fieldset>
+    <h5>Enter details of tikits:</h5>
+    <label for="tno"><b>Enter How much tikits you will want to book:</b></label>
+    <input type="text"placeholder="Enter no.of tikits" name="" id="tno"><br><br>
+    <p>If you change any data please enter reset button and fill up the from corectly !</p>
+     <input type="reset" value="reset"><br>
+    <p>Submit your from :</p>
+     <button type="Submit" style="background-color: rgb(8, 165, 60); color: white;">Submit</button>
+    <p> please wait to 24 hours for fiiling up the complete form </p>
+    <p>if your required no.of tikits are available we will mail after 24 ours.</p>
+
+
+</form>
+</body>
+</html>

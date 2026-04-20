@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image tag</title>
+</head>
+<body>
+    <img src="boyimage.png" width="400px" alt="No image">
+    <img src="./boyimage2.png" width="200px" alt="no image">
+    <picture>
+        <source media="(min-width:50px)" srcset="./boyimage2.png"/>
+        <img src="./boyimage2.png" width="100px" alt="image">
+    </picture>
+    <script>
+        function one(){
+            alert("you click on one")
+        }
+        function two(){
+            alert("image")
+        }
+    </script>
+</body>
+</html>

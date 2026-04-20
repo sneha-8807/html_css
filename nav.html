@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Centered Navbar with Profile</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: teal;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+    }
+
+    .nav-left img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+    }
+
+    .nav-center ul {
+      display: flex;
+      gap: 40px;
+      list-style: none;
+    }
+
+    .nav-center li {
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-around;
+      padding: 20px;
+    }
+
+    .left {
+      background-color: blueviolet;
+      color: white;
+      width: 40vw;
+      height: 80vh;
+      padding: 20px;
+    }
+
+    .right {
+      background-color: aqua;
+      color: black;
+      width: 40vw;
+      height: 80vh;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-left">
+      <img src="boyimage.png" alt="Profile Pic">
+    </div>
+    <div class="nav-center">
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="left">Left Box Content</div>
+    <div class="right">Right Box Content</div>
+  </div>
+
+</body>
+</html>

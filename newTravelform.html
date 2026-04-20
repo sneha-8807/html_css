@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Best Tour Travel – Trip Booking Form</title>
+
+  <!-- ----------  CSS  ---------- -->
+  <style>
+    /* --- Page background & typography --- */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #d4fc79, #96e6a1);
+      padding: 40px;
+      margin: 0;
+    }
+
+    /* --- Main card --- */
+    form {
+      background: #fff;
+      max-width: 700px;
+      margin: auto;
+      padding: 30px 35px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    /* --- Headings --- */
+    h1, h2, h3 {
+      text-align: center;
+    }
+    h1 { color: #340461; }
+    h2 { color: #333; font-size: 1.05rem; }
+    h3 { margin-top: 0; color: #000; }
+
+    /* --- Inputs & textarea --- */
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      box-sizing: border-box;
+    }
+    textarea { resize: vertical; }
+
+    /* --- Name row (three inputs on one line) --- */
+    .name-row {
+      display: flex;
+      gap: 10px;
+    }
+    .name-row input { flex: 1; }
+
+    /* --- Buttons --- */
+    input[type="reset"],
+    button[type="submit"] {
+      width: auto;
+      padding: 10px 24px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+    input[type="reset"] {
+      background: crimson;
+      color: #fff;
+      margin-right: 12px;
+    }
+    input[type="reset"]:hover { background: #a8081d; }
+
+    button[type="submit"] {
+      background: #08a53c;
+      color: #fff;
+      
+    }
+    button[type="submit"]:hover { background: #056c30; }
+
+    /* --- Fieldset styling --- */
+    fieldset {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 25px;
+    }
+    legend {
+      padding: 0 8px;
+      font-weight: bold;
+      color: #340461;
+    }
+
+    /* --- Small note text --- */
+    .note { font-size: 0.9rem; color: #555; }
+
+    /* --- Responsive tweaks --- */
+    @media (max-width: 600px) {
+      .name-row { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ----------  FORM  ---------- -->
+  <form action="Url" method="GET" autocomplete="off">
+
+    <h3>Welcome to Our Website…</h3>
+    <h1><u>Best Tour Travel</u></h1>
+    <h2>Thank you for choosing our travel service for your trip!</h2>
+    <hr>
+
+    <!-- -------- PERSONAL DETAILS -------- -->
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <label><b>Name:</b></label>
+      <div class="name-row">
+        <input type="text" name="fname"  placeholder="First name"  required>
+        <input type="text" name="mname"  placeholder="Middle name">
+        <input type="text" name="lname"  placeholder="Last name"   required>
+      </div>
+
+      <label><b>Date of Birth:</b></label>
+      <input type="date" name="dob" required>
+
+      <label><b>Aadhaar Number:</b></label>
+      <input type="text" name="aadhaar" placeholder="Enter your Aadhaar" pattern="[0-9]{12}" title="12‑digit Aadhaar number" required>
+
+      <label><b>Full Address:</b></label>
+      <textarea name="address" rows="4" placeholder="Enter your address" required></textarea>
+
+      <label><b>Mobile Number:</b></label>
+      <input type="tel" name="phone" placeholder="Phone number" pattern="[0-9]{10}" title="10‑digit phone number" required>
+
+      <label><b>Email:</b></label>
+      <input type="email" name="email" placeholder="Email ID" required>
+    </fieldset>
+
+    <!-- -------- TRIP DETAILS -------- -->
+    <fieldset>
+      <legend>Trip Details</legend>
+
+      <label><b>Trip Destination:</b></label>
+      <input type="text" name="destination" placeholder="Enter your trip place" required>
+
+      <p><b>Available dates for this trip:</b></p>
+      <label><b>Select Trip Date:</b></label>
+      <input list="availableDate" name="tripDate" required>
+      <datalist id="availableDate">
+        <option value="20,July,2025 - Bus (AC)">
+        <option value="28 July 2025 – Train (AC)">
+        <option value="15 August 2025 – Plane">
+        <option value="20 September 2025 – Train (AC)">
+        <option value="20 October 2025 – Train (AC)">
+        <option value="20 December 2025 – Bus (AC)">
+      </datalist>
+
+      <label><b>Number of Tickets:</b></label>
+      <input type="number" name="tickets" min="1" placeholder="Enter no. of tickets" required>
+    </fieldset>
+
+    <!-- -------- NOTES & BUTTONS -------- -->
+    <p class="note">If you need to change any data, click <b>Reset</b> and fill out the form again.</p>
+    <input type="reset" value="Reset">
+    <button type="submit">Submit</button>
+
+    <p class="note" style="margin-top: 18px;">Please allow up to 24 hours for processing.  
+      If your requested tickets are available, we’ll contact you by email.</p>
+
+  </form>
+</body>
+</html>
